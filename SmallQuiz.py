@@ -25,13 +25,13 @@ if answer == "Boston":
 else:
     print("Incorrect! The answer is Boston")
 
-print("\nQuestion 4: What is the capital of New York?")
+print("\nQuestion 4: What is the capital of Colorado?")
 answer = input("Your answer: ")
-if answer == "Albany":
+if answer == "Denver":
     print("Correct!")
     score += 1
 else:
-    print("Incorrect! The answer is Albany")
+    print("Incorrect! The answer is Denver")
 
 print("\nQuestion 5: What is the capital of Texas?")
 answer = input("Your answer: ")
