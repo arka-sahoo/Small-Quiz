@@ -1,1 +1,42 @@
-print("This is a file")
+print("Welcome to the Small Quiz!")
+score = 0
+
+print("\nQuestion 1: What is the capital of Nebraska?")
+answer = input("Your answer: ")
+if answer == "Lincoln":
+    print("Correct!")
+    score += 1
+else:
+    print("Incorrect! The answer is Lincoln")
+
+print("\nQuestion 2: What is the capital of Iowa?")
+answer = input("Your answer: ")
+if answer == "Des Moines":
+    print("Correct!")
+    score += 1
+else:
+    print("Incorrect! The answer is Des Moines")
+
+print("\nQuestion 3: What is the capital of Massachusetts?")
+answer = input("Your answer: ")
+if answer == "Boston":
+    print("Correct!")
+    score += 1
+else:
+    print("Incorrect! The answer is Boston")
+
+print("\nQuestion 4: What is the capital of New York?")
+answer = input("Your answer: ")
+if answer == "Albany":
+    print("Correct!")
+    score += 1
+else:
+    print("Incorrect! The answer is Albany")
+
+print("\nQuestion 5: What is the capital of Texas?")
+answer = input("Your answer: ")
+if answer == "Austin":
+    print("Correct!")
+    score += 1
+else:
+    print("Incorrect! The answer is Austin")
