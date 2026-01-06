@@ -40,3 +40,5 @@ if answer == "Austin":
     score += 1
 else:
     print("Incorrect! The answer is Austin")
+
+print(f"Congratulations! You scored {score} out of 5.")
